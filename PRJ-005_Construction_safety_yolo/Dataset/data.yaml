@@ -1,0 +1,13 @@
+train: /content/drive/MyDrive/YOLO_Learning/construction-safety/Dataset/train
+val: /content/drive/MyDrive/YOLO_Learning/construction-safety/Dataset/valid
+test: /content/drive/MyDrive/YOLO_Learning/construction-safety/Dataset/test
+
+nc: 5
+names: ['helmet', 'no-helmet', 'no-vest', 'person', 'vest']
+
+roboflow:
+  workspace: roboflow-100
+  project: construction-safety-gsnvb
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/roboflow-100/construction-safety-gsnvb/dataset/2
